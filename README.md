@@ -9,7 +9,7 @@
 
 <p>
   <a href="https://github.com/JohnTitorSama/BeatDrum/releases/latest">
-    <img src="https://img.shields.io/badge/Download-v1.0.0%20DMG-FF7838?style=for-the-badge&logo=apple&logoColor=white" alt="Download v1.0.0 DMG" />
+    <img src="https://img.shields.io/badge/Download-v1.0.1%20DMG-FF7838?style=for-the-badge&logo=apple&logoColor=white" alt="Download v1.0.1 DMG" />
   </a>
   <a href="https://ko-fi.com/johntitoor">
     <img src="https://img.shields.io/badge/Support%20on-Ko--fi-29ABE0?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
@@ -19,7 +19,7 @@
 <p>
   <img src="https://img.shields.io/badge/Platform-macOS%2012.0%2B%20(Apple%20Silicon)-1C1E26?style=flat-square" alt="macOS 12.0+ Apple Silicon" />
   <img src="https://img.shields.io/badge/Language-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%7C%20English-2B90D9?style=flat-square" alt="Bilingual Chinese & English" />
-  <img src="https://img.shields.io/badge/Version-v1.0.0-38D996?style=flat-square" alt="Version v1.0.0" />
+  <img src="https://img.shields.io/badge/Version-v1.0.1-38D996?style=flat-square" alt="Version v1.0.1" />
 </p>
 
 **[🇨🇳 中文说明](#-中文说明)** &nbsp;·&nbsp; **[🇬🇧 English](#-english)** &nbsp;·&nbsp; **[📦 前往 Releases 下载](https://github.com/JohnTitorSama/BeatDrum/releases)** &nbsp;·&nbsp; **[☕ Ko-fi 赞助支持](https://ko-fi.com/johntitoor)**
@@ -96,7 +96,7 @@
 
 ### ⬇️ 下载与安装
 
-- 👉 **立即下载最新安装包**：前往 **[Releases 页面](https://github.com/JohnTitorSama/BeatDrum/releases)** 下载 **`BeatDrum-v1.0.0-macOS-arm64.dmg`**
+- 👉 **立即下载最新安装包**：前往 **[Releases 页面](https://github.com/JohnTitorSama/BeatDrum/releases)** 下载 **`BeatDrum-v1.0.1-macOS-arm64.dmg`**
 - **系统要求**：macOS 12.0 及以上（Apple Silicon / M 系列芯片）
 - **安装步骤**：
   1. 双击打开 `.dmg` 镜像，将 **`BeatDrum.app`** 拖入 **`Applications`（应用程序）** 文件夹。
@@ -155,7 +155,7 @@ So I built **Beat Drum** — a lightweight, beginner-friendly macOS metronome an
 
 ### ⬇️ Download & Installation
 
-- 👉 **Download the latest release**: Visit the **[Releases page](https://github.com/JohnTitorSama/BeatDrum/releases)** and grab **`BeatDrum-v1.0.0-macOS-arm64.dmg`**.
+- 👉 **Download the latest release**: Visit the **[Releases page](https://github.com/JohnTitorSama/BeatDrum/releases)** and grab **`BeatDrum-v1.0.1-macOS-arm64.dmg`**.
 - **System Requirements**: macOS 12.0+ (Apple Silicon / M-series Mac).
 - **How to Install**:
   1. Open the `.dmg` file and drag **`BeatDrum.app`** into your **`Applications`** folder.
